@@ -1,3 +1,8 @@
+survival && stability now, 
+prep for the next season of life in the futures;
+both are necessary, 
+neither at the expense of the other. (20261201)
+
 copperoil (20261125)
 
 "lbydrllbydrllbyd" most likely stands for "Let bye-byes be bye-byes, don't repeat life's lessons," or it is a repetitive string of the acronym LBYD, which commonly stands for "Look Before You Leap" (with "R" and "L" representing "Right" and "Left" in certain context-specific variations, or simply a typo/repetition). (20261122)
